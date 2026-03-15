@@ -1,0 +1,32 @@
+[
+  {
+    "id": 1,
+    "username": "success_admin",
+    "email": "success@admin.com"
+  },
+  {
+    "id": 2,
+    "username": "Anupam",
+    "email": "anupam@gmail.com"
+  },
+  {
+    "id": 3,
+    "username": "admin",
+    "email": "admin@shipguard.com"
+  },
+  {
+    "id": 4,
+    "username": "Achyuta Biswal",
+    "email": "achyuta@gmail.com"
+  },
+  {
+    "id": 5,
+    "username": "Rahul Ranjan Kumar",
+    "email": "rahul199910hs@gmail.com"
+  },
+  {
+    "id": 6,
+    "username": "Muskan",
+    "email": "muskan@gmail.com"
+  }
+]

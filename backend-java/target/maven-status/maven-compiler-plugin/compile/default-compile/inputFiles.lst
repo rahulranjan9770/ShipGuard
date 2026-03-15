@@ -1,0 +1,7 @@
+D:\project\backend-java\src\main\java\com\shipment\earlywarning\AppConfig.java
+D:\project\backend-java\src\main\java\com\shipment\earlywarning\dto\PredictRequest.java
+D:\project\backend-java\src\main\java\com\shipment\earlywarning\entity\Shipment.java
+D:\project\backend-java\src\main\java\com\shipment\earlywarning\controller\ShipmentController.java
+D:\project\backend-java\src\main\java\com\shipment\earlywarning\EarlyWarningApplication.java
+D:\project\backend-java\src\main\java\com\shipment\earlywarning\service\ShipmentService.java
+D:\project\backend-java\src\main\java\com\shipment\earlywarning\repository\ShipmentRepository.java
